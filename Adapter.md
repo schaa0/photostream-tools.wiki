@@ -93,33 +93,41 @@ public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentV
 ```
 
 ### Zusätzliche Methoden
+Die in den folgenden Methoden verwendete Klasse `Item` ist als Platzhalter für die Klassen `Photo` und `Comment` zu verstehen.
+
 ```java
-public H getItemAtPosition(int position);
+public Item getItemAtPosition(int position);
 ```
+Gibt das Item(Photo oder Kommentar) an der entsprechenden Position zurück.
 ```java
 public void prepend(Item item);
 ```
+Fügt ein Item an den Anfang der Liste hinzu.
 ```java
 public void append(Item item);
 ```
+Hängt ein Item an das Ende der Liste an
 ```java
 public void append(Collection<Item> items);
 ```
+Hängt mehrere Items an das Ende der Liste an
 ```java
 public void set(Collection<Item> items);
 ```
+Ersetzt die aktuelle Liste durch `items`
 ```java
 public void remove(int id);
 ```
+Entfernt das Item in der Liste mit der gleichen `id`
 ```java
 public int getItemCount();
 ```
-```java
-protected boolean itemHasEqualId(int id, Item item);
-```
+Gibt die Anzahl der Elemente in der Liste zurück
 ```java
 public Bundle saveInstanceState();
 ```
+Speichert die Liste in ein `Bundle`
 ```java
 public void restoreInstanceState(Bundle bundle);
 ```
+Stellt die Liste aus einem `Bundle` wieder her
