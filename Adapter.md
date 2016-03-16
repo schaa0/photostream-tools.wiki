@@ -3,7 +3,7 @@ Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung
 * SimplePhotoAdapter
 * SimpleCommentAdapter
 
-Für detailliertere Beispiele bitte das Beispielprojekt (examples) anschauen
+Für detailliertere Beispiele zu den Adaptern bitte das Beispielprojekt (examples) anschauen
 
 ### SimplePhotoAdapter
 
@@ -90,4 +90,18 @@ public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentV
         }
     }
 }
+```
+
+### Zusätzliche Methoden
+```java
+public H getItemAtPosition(int position);
+public void prepend(item);
+public void append(item);
+public void append(Collection items);
+public void set(Collection items);
+public void remove(int id);
+public int getItemCount();
+protected boolean itemHasEqualId(int id, item);
+public Bundle saveInstanceState();
+public void restoreInstanceState(Bundle bundle);
 ```
