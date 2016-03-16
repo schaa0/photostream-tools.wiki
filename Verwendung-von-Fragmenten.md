@@ -10,9 +10,10 @@ public class ExampleActivity extends PhotoStreamFragmentActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
         if (savedInstanceState == null) {
-            getSupportFragmentManager().beginTransaction()
-                                       .replace(R.id.container, new ExampleFragment(), ExampleFragment.TAG)
-                                       .commit();
+            FragmentManager fm = getSupportFragmentManager();
+            fm.beginTransaction()
+              .replace(R.id.container, new ExampleFragment(), ExampleFragment.TAG)
+              .commit();
         }
 
     // Optional
@@ -32,8 +33,10 @@ public class ExampleActivity extends PhotoStreamFragmentActivity {
 
 Beispiel zu PhotoStreamFragment:
 ```java
-public class ExmapleFragment extends PhotoStreamFragment{
+public class ExampleFragment extends PhotoStreamFragment{
    
+    public static final String TAG = ExampleFragment.class.getName();
+
     @Override
     protected void onPhotoStreamServiceConnected(IPhotoStreamClient service, Bundle savedInstanceState) {
 
