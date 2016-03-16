@@ -3,8 +3,14 @@ Die Bibliothek stellt in der Klasse `BitmapUtils` drei Methoden bereit:
 ```java 
 void recycleBitmapFromImageViewIfNecessary(ImageView imageView)
 ```
-* `Bitmap decodeBitmapFromUri(Context context, Uri uri)`java
-* `byte[] bitmapToBytes(Bitmap bitmap)`java
+
+```java 
+Bitmap decodeBitmapFromUri(Context context, Uri uri)
+```
+
+```java 
+byte[] bitmapToBytes(Bitmap bitmap)
+```
 
 ### recycleBitmapFromImageViewIfNecessary(...)
 
