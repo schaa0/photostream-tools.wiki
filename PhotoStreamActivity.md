@@ -3,6 +3,8 @@ Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `Photo
 * `void onPhotoStreamServiceConnected(IPhotoStreamClient ...)`
 * `void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)`
 
+## onPhotoStreamServiceConnected(...)
+
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
 ```
@@ -11,6 +13,7 @@ void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle 
 }
 ```
 
+## onPhotoStreamServiceDisconnected(...)
 In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden.
 Beispiel:
 ```
