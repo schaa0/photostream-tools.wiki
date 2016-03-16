@@ -10,7 +10,7 @@ Um diese Klasse verwenden zu können, müssen Sie von dieser Klasse erben.
 
 Beispiel:
 
-```
+```java
 public class PhotoAdapter extends SimplePhotoAdapter<PhotoAdapter.PhotoViewHolder> {
 
     public PhotoAdapter() { }
@@ -52,7 +52,7 @@ public class PhotoAdapter extends SimplePhotoAdapter<PhotoAdapter.PhotoViewHolde
 
 }
 
-```
+```java
 
 ### SimpleCommentAdapter
 
