@@ -1,13 +1,17 @@
 Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `PhotoStreamActivity` erben. Die Klasse `PhotoStreamActivity` verlangt die Implementierung von zwei Methoden:
 
-* `void onPhotoStreamServiceConnected(IPhotoStreamClient ...)`
-* `void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)`
+```java
+void onPhotoStreamServiceConnected(IPhotoStreamClient ...)
+```
+```java
+void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
+```
 
 ### onPhotoStreamServiceConnected(...)
 
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
-```
+```java
 void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState){
     photoStreamClient.addOnPhotoLikeListener(this);
 }
@@ -16,7 +20,7 @@ void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle 
 ### onPhotoStreamServiceDisconnected(...)
 In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden.
 Beispiel:
-```
+```java
 void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState){
     photoStreamClient.removeOnPhotoLikeListener(this);
 }
