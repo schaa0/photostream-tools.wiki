@@ -11,7 +11,7 @@ void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle 
 }
 ```
 
-In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen ** registrierte Callbacks wieder entfernt werden.
+In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden.
 Beispiel:
 ```
 void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState){
