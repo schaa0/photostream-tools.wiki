@@ -1,7 +1,7 @@
-Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `PhotoStreamActivity` erben. Die Klasse `PhotoStreamActivity`verlangt die Implementierung von zwei Methoden:
+Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `PhotoStreamActivity` erben. Die Klasse `PhotoStreamActivity` verlangt die Implementierung von zwei Methoden:
 
-* `void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState)`
-* `void onPhotoStreamServiceDisconnected(IPhotoStreamClient photoStreamClient)`
+* `void onPhotoStreamServiceConnected(IPhotoStreamClient ...)`
+* `void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)`
 
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
