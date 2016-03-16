@@ -9,6 +9,101 @@
 * Senden von Kommentaren
 * Suchen von Photos
 
+### Methods
+
+```java
+void addOnPhotoLikeListener(OnPhotoLikeListener onPhotoLikeListener)
+Registriert einen Listener, der aufgerufen wird, wenn ein Photo von dem Nutzer geliked oder disliked wird
+```
+```java
+void removeOnPhotoLikeListener(OnPhotoLikeListener onPhotoLikeListener)
+```
+Entfernt den registrierten Listener
+```java
+void addOnGetCommentsResultListener(OnCommentsResultListener onCommentsResultListener)
+```
+Registriert einen Listener, der aufgerufen wird wenn Requests abgeschlossen sind, die Kommentare betreffen
+```java
+void removeOnGetCommentsResultListener(OnCommentsResultListener onCommentsResultListener)
+```
+Entfernt den registrierten Listener
+```java
+void addOnPhotosResultListener(OnPhotosResultListener onPhotosResultListener)
+```
+Registriert einen Listener, der aufgerufen wird wenn Requests abgeschlossen sind, die Photos betreffen
+```java
+void removeOnPhotosResultListener(OnPhotosResultListener onPhotosResultListener)
+```
+Entfernt den registrierten Listener
+```java
+void addOnSearchPhotosResultListener(OnSearchPhotosResultListener onSearchPhotosResultListener)
+```
+Registriert einen Listener, der aufgerufen wird wenn Requests abgeschlossen sind, die das Suchen nach Photos betreffen
+```java
+void removeOnSearchPhotosResultListener(OnSearchPhotosResultListener onSearchPhotosResultListener)
+```
+Entfernt den registrierten Listener
+```java
+void addOnPhotoUploadListener(OnPhotoUploadListener onPhotoUploadListener)
+```
+Registriert einen Listener, der aufgerufen wird wenn ein Photo an den Server gesendet wurde
+```java
+void removeOnPhotoUploadListener(OnPhotoUploadListener onPhotoUploadListener)
+```
+Entfernt den registrierten Listener
+```java
+boolean uploadPhoto(byte[] imageBytes, String description) throws IOException, JSONException
+```
+Sendet ein Photo an den Server mit der angegebenen Beschreibung
+```java
+void getPhotos()
+```
+Lädt die erste Seite des Photostreams
+```java
+void getMorePhotos()
+Lädt die nächste Seite des Photostreams
+```
+```java
+void searchPhotos(String query)
+```
+Sucht Photos im Stream anhand der Photobeschreibung. Es wird die erste Seite von Photos des Ergebnisses geliefert.
+```java
+void searchMorePhotos()
+```
+Lädt Photos der nächsten Seite 
+```java
+void deletePhoto(Photo photo)
+```
+Löscht ein Photo aus dem Stream
+```java
+void likePhoto(int photoId)
+```
+Liked ein Photo im Stream
+```java
+void dislikePhoto(int photoId)
+```
+Entfernt den Like von dem Photo
+```java
+boolean hasUserLikedPhoto(int photoId)
+```
+Gibt `true` zurück wenn das Photo aktuell vom Nutzer geliked ist.
+```java
+void getComments(int photoId)
+```
+Startet des Laden von Kommentaren zu einem Photo(anhand der `photoId`) aus dem Stream
+```java
+void sendComment(int photoId, String comment)
+```
+Startet das Senden eines Kommentars an den Server. Der Kommentar wird dem Photo mit der `photoId` zugeordnet.
+```java
+void deleteComment(Comment comment)
+```
+Löscht einen Kommentar aus dem Stream
+```java
+boolean hasOpenRequestsOfType(RequestType requestType)
+```
+Gibt `true` zurück, wenn momentan ein Request des angegebenen `requestType` noch verarbeitet wird.
+
 ### Callbacks
 
 Interface | Verwendung
