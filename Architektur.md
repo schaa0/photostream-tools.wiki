@@ -1,7 +1,7 @@
 Der Server ist in JavaScript programmiert, Client in Java (Android).
 
 Hauptsächlich verwendete Frameworks, Bibliotheken:
-* Express (NodeJS)
+* express (NodeJS)
 * socket.io (WebSocket)
 * node-mysql (MySQL Datenbanktreiber für NodeJS)
 
