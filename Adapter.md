@@ -3,6 +3,8 @@ Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung
 * SimplePhotoAdapter
 * SimpleCommentAdapter
 
+Für detailliertere Beispiele bitte das Beispielprojekt (examples) anschauen
+
 ### SimplePhotoAdapter
 
 Dieser Adapter kann verwendet werden um Photos in einer RecyclerView anzuzeigen.
