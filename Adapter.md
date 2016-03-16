@@ -95,13 +95,31 @@ public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentV
 ### Zusätzliche Methoden
 ```java
 public H getItemAtPosition(int position);
-public void prepend(item);
-public void append(item);
-public void append(Collection items);
-public void set(Collection items);
+```
+```java
+public void prepend(Item item);
+```
+```java
+public void append(Item item);
+```
+```java
+public void append(Collection<Item> items);
+```
+```java
+public void set(Collection<Item> items);
+```
+```java
 public void remove(int id);
+```
+```java
 public int getItemCount();
-protected boolean itemHasEqualId(int id, item);
+```
+```java
+protected boolean itemHasEqualId(int id, Item item);
+```
+```java
 public Bundle saveInstanceState();
+```
+```java
 public void restoreInstanceState(Bundle bundle);
 ```
