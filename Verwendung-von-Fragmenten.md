@@ -1,0 +1,48 @@
+Um in der App Fragmente verwenden zu können, muss die zugehörige Activity von `PhotoStreamFragmentActivity` erben.
+Alle Fragmente, die mit dem Server kommunizieren sollen, müssen von `PhotoStreamFragment` erben.
+
+Beispiel zu `PhotoStreamFragmentActivity`:
+```java
+public class ExampleActivity extends PhotoStreamFragmentActivity {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        if (savedInstanceState == null) {
+            getSupportFragmentManager().beginTransaction()
+                                       .replace(R.id.container, new ExampleFragment(), ExampleFragment.TAG)
+                                       .commit();
+        }
+
+    // Optional
+    @Override
+    protected void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState) {
+        super.onPhotoStreamServiceConnected(photoStreamClient, savedInstanceState);
+    }
+
+    // Optional
+    @Override
+    protected void onPhotoStreamServiceDisconnected(IPhotoStreamClient photoStreamClient) {
+        super.onPhotoStreamServiceDisconnected(photoStreamClient);
+    }
+
+}
+```
+
+Beispiel zu PhotoStreamFragment:
+```java
+public class ExmapleFragment extends PhotoStreamFragment{
+   
+    @Override
+    protected void onPhotoStreamServiceConnected(IPhotoStreamClient service, Bundle savedInstanceState) {
+
+    }
+
+    @Override
+    protected void onPhotoStreamServiceDisconnected(IPhotoStreamClient service) {
+
+    }
+
+}
+```
