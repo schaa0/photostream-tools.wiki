@@ -18,3 +18,8 @@ void onPhotoStreamServiceConnected(IPhotoStreamClient photoStreamClient, Bundle 
     photoStreamClient.removeOnPhotoLikeListener(this);
 }
 ```
+
+Zusätzliche Methoden | Beschreibung
+-------------------- | ------------
+`boolean connectedToService()` | Gibt `true` zurück, wenn die Activity mit dem Service verbunden ist
+`IPhotoStreamClient getPhotoStreamClient()` | Gibt die Instanz des Clients zurück wenn der Service verbunden ist, ansonsten `null`
