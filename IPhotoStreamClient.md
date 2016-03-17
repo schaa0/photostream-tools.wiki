@@ -1,5 +1,7 @@
 ### IPhotoStreamClient
 
+Eine Instanz dieses Typs wird von der Klasse `PhotoStreamService` gekapselt.
+
 Über dieses Interface kann mit dem Server oder der lokalen Datenbank kommuniziert werden.
 * Hochladen von Photos
 * Abrufen von Photos
