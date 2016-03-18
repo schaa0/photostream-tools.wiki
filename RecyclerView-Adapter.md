@@ -100,15 +100,15 @@ public Item getItemAtPosition(int position);
 ```
 Gibt das Item(Photo oder Kommentar) an der entsprechenden Position zurück.
 ```java
-public void prepend(Item item);
+public void addAtFront(Item item);
 ```
 Fügt ein Item an den Anfang der Liste hinzu.
 ```java
-public void append(Item item);
+public void add(Item item);
 ```
 Hängt ein Item an das Ende der Liste an
 ```java
-public void append(Collection<Item> items);
+public void addAll(Collection<Item> items);
 ```
 Hängt mehrere Items an das Ende der Liste an
 ```java
