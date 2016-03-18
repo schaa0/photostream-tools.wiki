@@ -80,7 +80,7 @@ public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentV
         holder.commentTextView.setText(comment.getMessage());
     }
 
-    public static final class CommentViewHolder extends RecyclerView.ViewHolder{
+    static final class CommentViewHolder extends RecyclerView.ViewHolder{
 
         public TextView commentTextView;
 
