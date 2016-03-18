@@ -110,11 +110,11 @@ Gibt `true` zurück, wenn momentan ein Request des angegebenen `requestType` noc
 
 Interface | Verwendung
 --------- | ------------
-<a href="#OnPhotosListener">OnPhotosListener</div>   | Abrufen des Photostreams
-<a href="#OnPhotoLikeListener">OnPhotoLikeListener</div>      | Liken oder Disliken eines Photos
-<a href="#OnCommentsListener">OnCommentsListener</div> | Abrufen von Kommentaren zu einem Photo, Senden von Kommentaren
-<a href="#OnPhotoUploadListener">OnPhotoUploadListener</div>    | Veröffentlichen eines Photos
-<a href="#OnSearchPhotosListener">OnSearchPhotosListener</div>   | Suchen im Stream nach Photos
+<a href="#onphotoslistener">OnPhotosListener</div>   | Abrufen des Photostreams
+<a href="#onphotolikelistener">OnPhotoLikeListener</div>      | Liken oder Disliken eines Photos
+<a href="#oncommentslistener">OnCommentsListener</div> | Abrufen von Kommentaren zu einem Photo, Senden von Kommentaren
+<a href="#onphotouploadlistener">OnPhotoUploadListener</div>    | Veröffentlichen eines Photos
+<a href="#onsearchphotoslistener">OnSearchPhotosListener</div>   | Suchen im Stream nach Photos
 
 <div id="OnPhotosListener"></div>
 ##### OnPhotosListener
