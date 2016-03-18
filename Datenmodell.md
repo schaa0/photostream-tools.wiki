@@ -21,6 +21,15 @@ Methode | Beschreibung
 `String getMessage()` | Liefert den Inhalt des Kommentars
 `boolean isDeletable()` | Wenn der Nutzer der Urheber des Kommentars ist, dann kann er diesen Kommentar löschen
 
+### HttpResult
+
+Repräsentiert einen Fehler der während eines Http Requests auftreten kann.
+
+Methode | Beschreibung
+--------- | ------------
+`int getResponseCode()` | Gibt den HTTP Status Code des Fehlers zurück
+`String getMessage()` | Fehlernachricht vom Server oder Client
+
 ## QueryResult
 
 ### PhotoQueryResult
