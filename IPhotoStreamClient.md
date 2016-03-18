@@ -15,8 +15,8 @@ Eine Instanz dieses Typs wird von der Klasse `PhotoStreamService` gekapselt.
 
 ```java
 void addOnPhotoLikeListener(OnPhotoLikeListener onPhotoLikeListener)
-Registriert einen Listener, der aufgerufen wird, wenn ein Photo von dem Nutzer geliked oder disliked wird
 ```
+Registriert einen Listener, der aufgerufen wird, wenn ein Photo von dem Nutzer geliked oder disliked wird
 ```java
 void removeOnPhotoLikeListener(OnPhotoLikeListener onPhotoLikeListener)
 ```
