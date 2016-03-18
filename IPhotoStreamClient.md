@@ -58,11 +58,11 @@ boolean uploadPhoto(byte[] imageBytes, String description) throws IOException, J
 ```
 Sendet ein Photo an den Server mit der angegebenen Beschreibung
 ```java
-void getPhotos()
+void loadPhotos()
 ```
 Lädt die erste Seite des Photostreams
 ```java
-void getMorePhotos()
+void loadMorePhotos()
 ```
 Lädt die nächste Seite des Photostreams
 ```java
@@ -82,7 +82,7 @@ void likePhoto(int photoId)
 ```
 Liked ein Photo im Stream
 ```java
-void dislikePhoto(int photoId)
+void resetLikeForPhoto(int photoId)
 ```
 Entfernt den Like von dem Photo
 ```java
@@ -90,11 +90,11 @@ boolean hasUserLikedPhoto(int photoId)
 ```
 Gibt `true` zurück wenn das Photo aktuell vom Nutzer geliked ist.
 ```java
-void getComments(int photoId)
+void loadComments(int photoId)
 ```
 Startet des Laden von Kommentaren zu einem Photo(anhand der `photoId`) aus dem Stream
 ```java
-void sendComment(int photoId, String comment)
+void uploadComment(int photoId, String comment)
 ```
 Startet das Senden eines Kommentars an den Server. Der Kommentar wird dem Photo mit der `photoId` zugeordnet.
 ```java
@@ -110,14 +110,14 @@ Gibt `true` zurück, wenn momentan ein Request des angegebenen `requestType` noc
 
 Interface | Verwendung
 --------- | ------------
-<a href="#OnPhotosResultListener">OnPhotosResultListener</div>   | Abrufen des Photostreams
+<a href="#OnPhotosListener">OnPhotosListener</div>   | Abrufen des Photostreams
 <a href="#OnPhotoLikeListener">OnPhotoLikeListener</div>      | Liken oder Disliken eines Photos
-<a href="#OnCommentsResultListener">OnCommentsResultListener</div> | Abrufen von Kommentaren zu einem Photo, Senden von Kommentaren
+<a href="#OnCommentsListener">OnCommentsListener</div> | Abrufen von Kommentaren zu einem Photo, Senden von Kommentaren
 <a href="#OnPhotoUploadListener">OnPhotoUploadListener</div>    | Veröffentlichen eines Photos
-<a href="#OnSearchPhotosResultListener">OnSearchPhotosResultListener</div>   | Suchen im Stream nach Photos
+<a href="#OnSearchPhotosListener">OnSearchPhotosListener</div>   | Suchen im Stream nach Photos
 
-<div id="OnPhotosResultListener"></div>
-##### OnPhotosResultListener
+<div id="OnPhotosListener"></div>
+##### OnPhotosListener
 Methode | Beschreibung
 --------- | ------------
   `void onPhotosReceived(PhotoQueryResult result)` | Wird aufgerufen wenn das Ergebnis zu dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()` geladen wurde
@@ -134,8 +134,8 @@ Methode | Beschreibung
   `void onPhotoDisliked(int photoId)` | Wird aufgerufen wenn ein Photo erfolgreich disliked wurde
   `void onPhotoLikeFailed(int photoId, HttpResult httpResult)` | Wird aufgerufen wenn ein like bzw dislike fehlschlägt
 
-<div id="OnCommentsResultListener"></div>
-#### OnCommentsResultListener
+<div id="OnCommentsListener"></div>
+#### OnCommentsListener
 Methode | Beschreibung
 ------- | ------------
   `void onGetComments(int photoId, List<Comment> comments)` | Wird aufgerufen wenn Kommentare zu einem Photo geladen wurden
@@ -153,8 +153,8 @@ Methode | Beschreibung
   `void onPhotoUploaded(Photo photo)` | Wird aufgerufen wenn ein Photo erfolgreich an den Server gesendet wurde
   `void onPhotoUploadFailed(HttpResult httpResult)` | Wird aufgerufen wenn beim Senden eines Photos an den Server ein Fehler aufgetreten ist
   
-<div id="OnSearchPhotosResultListener"></div>
-#### OnSearchPhotosResultListener
+<div id="OnSearchPhotosListener"></div>
+#### OnSearchPhotosListener
 Methode | Beschreibung
 --------- | ------------
   `void onSearchedPhotosReceived(PhotoQueryResult result)` | Wird aufgerufen wenn das Ergebnis zu dem Funktionsaufruf von `IPhotoStreamClient.searchPhotos(String query)` geladen wurde
