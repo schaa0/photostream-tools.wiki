@@ -12,7 +12,7 @@ void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
 ```java
-public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener{
+public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener {
 
     ...
 
@@ -30,7 +30,7 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
 In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden.
 Beispiel:
 ```java
-public ExampleActivity extends PhotoStreamActivity implements IPhotoStreamClient{
+public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener {
 
     ...
 
