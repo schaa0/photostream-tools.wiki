@@ -122,7 +122,7 @@ Methode | Beschreibung
 --------- | ------------
   `void onPhotosReceived(PhotoQueryResult result)` | Wird aufgerufen wenn das Ergebnis zu dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()` geladen wurde
   `void onReceivePhotosFailed(HttpResult httpResult)` | Wird aufgerufen wenn ein Fehler aufgetreten ist
-  `void onNoNewPhotosReceived()` | Wird aufgerufen wenn keine neuen Photos im Stream enthalten sind nach dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()`.
+  `void onNoNewPhotosAvailable()` | Wird aufgerufen wenn keine neuen Photos im Stream enthalten sind nach dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()`.
   `void onNewPhotoReceived(Photo photo)` | Wird aufgerufen wenn ein eigenes Photo erfolgreich gesendet wurde, oder ein anderer Nutzer ein neues Photo gesendet hat
   `void onPhotoDeleted(int photoId)` | Wird aufgerufen wenn eigenes Photo erfolgreich gelöscht worden ist oder ein anderer Nutzer sein Photo gelöscht hat
   `void onPhotoDeleteFailed(int photoId, HttpResult httpResult)` | Wird aufgerufen wenn beim Löschen eines Photos ein Fehler aufgetreten ist
