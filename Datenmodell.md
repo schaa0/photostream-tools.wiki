@@ -8,6 +8,7 @@ Methode | Beschreibung
 `String getDescription()` | Beschreibung zu dem Photo
 `boolean isLiked()` | Liefert zurück ob das Photo vom Nutzer geliked wurde
 `boolean isDeletable()` | Wenn der Nutzer der Urheber des Photos ist, dann kann er das Photo löschen
+`int getCommentCount()` | Liefert die Anzahl der Kommentare zu dem Photo zurück
 `String getImageFilePath()`| Liefert den absoluten Dateipfad zurück unter dem das Photo auf dem Gerät abgespeichert ist
 
 ### Comment
