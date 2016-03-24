@@ -60,7 +60,7 @@ Sendet ein Photo an den Server mit der angegebenen Beschreibung
 ```java
 void loadPhotos(boolean photosDisplayedInStream)
 ```
-Lädt die erste Seite des Photostreams. `true` übergeben für photosDisplayedInStream wenn Photos im lokalen Stream vorhanden sind, ansonsten `false`
+Lädt die erste Seite des Photostreams. `true` übergeben für `photosDisplayedInStream` wenn Photos im lokalen Stream vorhanden sind, ansonsten `false`
 ```java
 void loadMorePhotos()
 ```
