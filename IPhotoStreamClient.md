@@ -58,9 +58,9 @@ boolean uploadPhoto(byte[] imageBytes, String description) throws IOException, J
 ```
 Sendet ein Photo an den Server mit der angegebenen Beschreibung
 ```java
-void loadPhotos()
+void loadPhotos(boolean photosDisplayedInStream)
 ```
-Lädt die erste Seite des Photostreams
+Lädt die erste Seite des Photostreams. `true` übergeben für photosDisplayedInStream wenn Photos im lokalen Stream vorhanden sind, ansonsten `false`
 ```java
 void loadMorePhotos()
 ```
@@ -122,6 +122,7 @@ Methode | Beschreibung
 --------- | ------------
   `void onPhotosReceived(PhotoQueryResult result)` | Wird aufgerufen wenn das Ergebnis zu dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()` geladen wurde
   `void onReceivePhotosFailed(HttpResult httpResult)` | Wird aufgerufen wenn ein Fehler aufgetreten ist
+  `void onNoNewPhotosReceived()` | Wird aufgerufen wenn keine neuen Photos im Stream enthalten sind nach dem Funktionsaufruf von `IPhotoStreamClient.getPhotos()`.
   `void onNewPhotoReceived(Photo photo)` | Wird aufgerufen wenn ein eigenes Photo erfolgreich gesendet wurde, oder ein anderer Nutzer ein neues Photo gesendet hat
   `void onPhotoDeleted(int photoId)` | Wird aufgerufen wenn eigenes Photo erfolgreich gelöscht worden ist oder ein anderer Nutzer sein Photo gelöscht hat
   `void onPhotoDeleteFailed(int photoId, HttpResult httpResult)` | Wird aufgerufen wenn beim Löschen eines Photos ein Fehler aufgetreten ist
