@@ -48,5 +48,5 @@ public ExampleActivity extends PhotoStreamActivity implements IPhotoStreamClient
 
 Methode | Beschreibung
 -------------------- | ------------
-`boolean connectedToService()` | Gibt `true` zurück, wenn die Activity mit dem Service verbunden ist
+`boolean isConnectedToService()` | Gibt `true` zurück, wenn die Activity mit dem Service verbunden ist
 `IPhotoStreamClient getPhotoStreamClient()` | Gibt die Instanz des Clients zurück wenn der Service verbunden ist, ansonsten `null`
