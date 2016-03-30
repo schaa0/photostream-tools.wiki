@@ -48,5 +48,5 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
 
 Methode | Beschreibung
 -------------------- | ------------
-`boolean isConnectedToService()` | Gibt `true` zurück, wenn die Activity mit dem Service verbunden ist
-`IPhotoStreamClient getPhotoStreamClient()` | Gibt die Instanz des Clients zurück wenn der Service verbunden ist, ansonsten `null`
+`boolean isConnectedToService()` | Liefert `true` zurück, wenn die Activity mit dem Service verbunden ist
+`IPhotoStreamClient getPhotoStreamClient()` | Liefert die Instanz des Clients zurück wenn der Service verbunden ist, ansonsten `null`
