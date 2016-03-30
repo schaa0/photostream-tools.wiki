@@ -3,11 +3,6 @@ Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `Photo
 ```java
 void onPhotoStreamServiceConnected(IPhotoStreamClient ...)
 ```
-```java
-void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
-```
-
-### onPhotoStreamServiceConnected(...)
 
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
@@ -26,8 +21,11 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
 }
 ```
 
-### onPhotoStreamServiceDisconnected(...)
-In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden.
+```java
+void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
+```
+
+In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden. Wird dies nicht durchgeführt, entsteht ein Memory Leak. Das bedeutet, dass die Instanz des Callbacks(hier die Activity) vom Garbage Collector nicht aus dem Speicher entfernt werden kann, weil `photoStreamClient` noch eine Referenz auf die Activity hält.
 Beispiel:
 ```java
 public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener {
