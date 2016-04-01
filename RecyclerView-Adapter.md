@@ -1,9 +1,9 @@
-Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung
+Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung. Diese Adapter können mit einer <a target="_blank" href="http://developer.android.com/training/material/lists-cards.html">RecyclerView</a> verwendet werden.
 
 * SimplePhotoAdapter
 * SimpleCommentAdapter
 
-Für detailliertere Beispiele zu den Adaptern bitte das Beispielprojekt (examples) anschauen
+Für detailliertere Beispiele zu den Adaptern bitte das Beispielprojekt <a href="https://github.com/aschattney/photostream-tools/tree/master/examples" target="_blank">Examples</a> anschauen
 
 ### SimplePhotoAdapter
 
@@ -92,42 +92,6 @@ public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentV
 }
 ```
 
-### Zusätzliche Methoden
-Die in den folgenden Methoden verwendete Klasse `Item` ist als Platzhalter für die Klassen `Photo` und `Comment` zu verstehen.
+### Methoden
 
-```java
-public Item getItemAtPosition(int position);
-```
-Gibt das Item(Photo oder Kommentar) an der entsprechenden Position zurück.
-```java
-public void addAtFront(Item item);
-```
-Fügt ein Item an den Anfang der Liste hinzu.
-```java
-public void add(Item item);
-```
-Hängt ein Item an das Ende der Liste an
-```java
-public void addAll(Collection<Item> items);
-```
-Hängt mehrere Items an das Ende der Liste an
-```java
-public void set(Collection<Item> items);
-```
-Ersetzt die aktuelle Liste durch `items`
-```java
-public void remove(int id);
-```
-Entfernt das Item in der Liste mit der gleichen `id`
-```java
-public int getItemCount();
-```
-Gibt die Anzahl der Elemente in der Liste zurück
-```java
-public Bundle saveInstanceState();
-```
-Speichert die Liste in ein `Bundle`
-```java
-public void restoreInstanceState(Bundle bundle);
-```
-Stellt die Liste aus einem `Bundle` wieder her
+<a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/adapter/package-summary.html">Javadoc</a>
