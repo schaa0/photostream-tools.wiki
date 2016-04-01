@@ -4,4 +4,4 @@ Ist die App beendet und ein anderer Nutzer sendet ein neues Photo an den Server,
 
 `hochschuledarmstadt.photostream_tools.intent.NEW_PHOTO`
 
-Über einen Broadcast Receiver kann dieser Intent empfangen werden.
+Über einen <a target="_blank" href="http://codetheory.in/android-broadcast-receivers/">Broadcast Receiver</a> kann dieser Intent empfangen werden.
