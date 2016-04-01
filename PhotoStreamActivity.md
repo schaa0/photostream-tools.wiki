@@ -23,7 +23,7 @@ onSaveInstanceState()
 onStop()
 onPhotoStreamServiceDisconnected()
 onDestroy()
-
+--------------------------------------
 onCreate()
 onRestart()
 onStart()
