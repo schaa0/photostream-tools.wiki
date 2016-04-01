@@ -1,5 +1,4 @@
-Um in der App Fragmente verwenden zu können, muss die zugehörige Activity von `PhotoStreamFragmentActivity` erben.
-Alle Fragmente, die mit dem Server kommunizieren sollen, müssen von `PhotoStreamFragment` erben.
+Um mit einem Fragment auf das Objekt des Typs `IPhotoStreamClient` zugreifen zu können, muss die zu dem Fragment übergeordnete Activity von `PhotoStreamFragmentActivity` erben und das Fragment selbst von `PhotoStreamFragment` erben.
 
 Beispiel zu `PhotoStreamFragmentActivity`:
 ```java
