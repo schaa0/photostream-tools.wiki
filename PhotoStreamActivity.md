@@ -33,7 +33,7 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
     ...
 
     @Override
-    public void onPhotoStreamServiceDisconnected(IPhotoStreamClient photoStreamClient, Bundle savedInstanceState){
+    public void onPhotoStreamServiceDisconnected(IPhotoStreamClient photoStreamClient){
         photoStreamClient.removeOnPhotoLikeListener(this);
     }
 
@@ -42,9 +42,5 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
 }
 ```
 
-### Zusätzliche Methoden
-
-Methode | Beschreibung
--------------------- | ------------
-`boolean isConnectedToService()` | Liefert `true` zurück, wenn die Activity mit dem Service verbunden ist
-`IPhotoStreamClient getPhotoStreamClient()` | Liefert die Instanz des Clients zurück wenn der Service verbunden ist, ansonsten `null`
+### Andere Methoden
+<a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/package-summary.html">Javadoc</a>
