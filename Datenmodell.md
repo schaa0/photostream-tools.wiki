@@ -12,9 +12,9 @@ Repräsentiert einen Kommentar zu einem Photo =>
 
 Repräsentiert eine Seite von Photos aus dem Photostream => <a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/model/PhotoQueryResult.html">Javadoc</a>
 
-### CommentQueryResult
+### LoadCommentsQueryResult
 
-Repräsentiert alle Kommentare zu einem Photo aus dem PhotoStream => <a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/model/CommentQueryResult.html">Javadoc</a>
+Repräsentiert alle Kommentare zu einem Photo aus dem PhotoStream => <a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/model/LoadCommentsQueryResult.html">Javadoc</a>
 
 ### HttpResult
 
