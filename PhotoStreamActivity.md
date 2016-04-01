@@ -3,6 +3,43 @@ Jede Activity, die mit dem Server kommunizieren soll, muss von der Klasse `Photo
 ```java
 void onPhotoStreamServiceConnected(IPhotoStreamClient ...)
 ```
+```java
+void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
+```
+
+### Activity Lebenszyklus
+
+#### Starten der Activity
+```java
+onCreate()
+onStart()
+onResume()
+onPhotoStreamServiceConnected()
+```
+#### Wechseln des Orientierungsmodus (Portrait => Landscape || Landscape => Portrait)
+```java
+onPause()
+onSaveInstanceState()
+onStop()
+onPhotoStreamServiceDisconnected()
+onDestroy()
+
+onCreate()
+onRestart()
+onStart()
+onResume()
+onPhotoStreamServiceConnected()
+```
+
+#### Beenden der Activity (Back Button)
+```java
+onPause()
+onStop()
+onPhotoStreamServiceDisconnected()
+onDestroy()
+```
+
+Die Verbindung zu dem Service wird erst getrennt, wenn die Activity tatsächlich beendet wird. Wird die Activity nur in den Hintergrund gebracht (z.B. durch Home-Button oder Starten einer neuen Activity), dann bleibt die Verbindung zu dem Service erhalten!
 
 In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
 Beispiel:
