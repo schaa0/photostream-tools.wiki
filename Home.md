@@ -8,5 +8,8 @@
 ## PhotoStreamActivity
 <a href="https://github.com/aschattney/photostream-tools/wiki/PhotoStreamActivity">Link</a>
 
-## Erklärungen zu dem Datenmodell
+## Datenmodell
 <a href="https://github.com/aschattney/photostream-tools/wiki/Datenmodell">Link</a>
+
+## Javadoc
+<a href="http://aschattney.github.io/photostream-tools-javadoc/">Link</a>
