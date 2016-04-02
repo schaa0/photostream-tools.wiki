@@ -13,6 +13,28 @@ Folgende Funktionalitäten werden von der Bibliothek unterstützt:
 - Löschen von Kommentaren durch deren Urheber
 - Push Benachrichtigungen werden weitergeleitet, wenn ein neues Photo im Stream vorhanden ist
 
+## Einbinden der Bibliothek in ein Android Studio Projekt
+
+In der `build.gradle` Datei innerhalb des Moduls <i>app</i>:
+```gradle
+dependencies {
+  ...
+  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.34'
+}
+```
+
+Im Android Manifest:
+```xml
+...
+<application>
+  ...
+    <meta-data
+        android:name="PHOTOSTREAM_URL"
+        android:value="http://ip:port" />
+  ...
+</application>
+```
+
 ## Architektur
 
 <a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png" align="center"></a>
