@@ -35,6 +35,9 @@ Folgende Funktionalitäten werden von der Bibliothek unterstützt:
 ## Push-Benachrichtigungen
 <a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Push-Benachrichtigungen">Link</a>
 
+## Beispielprojekt zur Demonstration der Funktionen
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/tree/master/examples">Link</a>
+
 ## Methoden für Bitmaps
 <a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Methoden-für-Bitmaps">Link</a>
 
