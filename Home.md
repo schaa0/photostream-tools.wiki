@@ -5,7 +5,10 @@
 ## Detaillierte Architekturen
 <a target="_blank" href="http://aschattney.github.io/photostream-tools-architecture/">Link</a>
 
-## PhotoStreamActivity
+## Antworten vom Server erhalten
+<a href="https://github.com/aschattney/photostream-tools/wiki/PhotoStreamActivity">Link</a>
+
+## Requests an den Server senden
 <a href="https://github.com/aschattney/photostream-tools/wiki/PhotoStreamActivity">Link</a>
 
 ## Datenmodell
