@@ -6,25 +6,25 @@
 <a target="_blank" href="http://aschattney.github.io/photostream-tools-architecture/">Link</a>
 
 ## Antworten vom Server erhalten
-<a href="https://github.com/aschattney/photostream-tools/wiki/Antworten-vom-Server-erhalten">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Antworten-vom-Server-erhalten">Link</a>
 
 ## Requests an den Server senden
-<a href="https://github.com/aschattney/photostream-tools/wiki/Requests-an-den-Server-senden">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Requests-an-den-Server-senden">Link</a>
 
 ## Datenmodell
-<a href="https://github.com/aschattney/photostream-tools/wiki/Datenmodell">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Datenmodell">Link</a>
 
 ## Anzeigen von Photos/Kommentaren in einer Liste
-<a href="https://github.com/aschattney/photostream-tools/wiki/RecyclerView-Adapter">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/RecyclerView-Adapter">Link</a>
 
 ## Push-Benachrichtigungen
-<a href="https://github.com/aschattney/photostream-tools/wiki/Push-Benachrichtigungen">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Push-Benachrichtigungen">Link</a>
 
 ## Methoden für Bitmaps
-<a href="https://github.com/aschattney/photostream-tools/wiki/Methoden-für-Bitmaps">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Methoden-für-Bitmaps">Link</a>
 
 ## Verwendung von Fragmenten
-<a href="https://github.com/aschattney/photostream-tools/wiki/Verwendung-von-Fragmenten">Link</a>
+<a target="_blank" href="https://github.com/aschattney/photostream-tools/wiki/Verwendung-von-Fragmenten">Link</a>
 
 ## Dokumentation der Klassen - Javadoc
-<a href="http://aschattney.github.io/photostream-tools-javadoc/">Link</a>
+<a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/">Link</a>
