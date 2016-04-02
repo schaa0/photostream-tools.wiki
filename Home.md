@@ -30,7 +30,7 @@ In der `build.gradle` Datei innerhalb des Moduls <i>app</i>:
 ```gradle
 dependencies {
   ...
-  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.34'
+  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.35'
 }
 ```
 
