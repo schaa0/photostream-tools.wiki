@@ -1,6 +1,6 @@
 ## PhotoStreamService
 
-Ist die App beendet und ein anderer Nutzer sendet ein neues Photo an den Server, dann sendet der PhotoStreamService einen Intent:
+Ist die App im Hintergrund oder beendet und ein anderer Nutzer sendet ein neues Photo an den Server, dann sendet der PhotoStreamService einen Intent:
 
 `hochschuledarmstadt.photostream_tools.intent.NEW_PHOTO`
 
