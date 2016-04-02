@@ -1,15 +1,17 @@
 ## Allgemein
 
 Diese Bibliothek kapselt die Anwendungslogik zu einer <b>Photostream App</b>. In dieser App sollen Photos mit einer Beschreibung dargestellt werden. Die Photos werden auf einem zentralen Server (<a href="https://github.com/aschattney/photostream-server">Link zum Projekt</a>) gespeichert.
+
 Folgende Funktionalitäten werden von der Bibliothek unterstützt:
-* Veröffentlichen von Photos mit Beschreibung über den Photostream Server
-* Laden von Photos aus dem Photostream
-* Löschen eines Photos aus dem Photostream durch deren Urheber
-* Liken von Photos
-* Hinzufügen von Kommentaren zu einem Photo
-* Anzeigen der Kommentare zu einem Photo
-* Löschen von Kommentaren durch deren Urheber
-* Push Benachrichtigung werden weitergeleitet, wenn ein neues Photo im Stream vorhanden ist
+
+- Veröffentlichen von Photos mit Beschreibung über den Photostream Server
+- Laden von Photos aus dem Photostream
+- Löschen von Photos aus dem Photostream durch deren Urheber
+- Liken von Photos
+- Hinzufügen von Kommentaren zu einem Photo
+- Laden der Kommentare zu einem Photo
+- Löschen von Kommentaren durch deren Urheber
+- Push Benachrichtigungen werden weitergeleitet, wenn ein neues Photo im Stream vorhanden ist
 
 ## Architektur
 
