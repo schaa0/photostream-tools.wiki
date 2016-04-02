@@ -26,5 +26,5 @@
 ## Verwendung von Fragmenten
 <a href="https://github.com/aschattney/photostream-tools/wiki/Verwendung-von-Fragmenten">Link</a>
 
-## Javadoc
+## Dokumentation der Klassen - Javadoc
 <a href="http://aschattney.github.io/photostream-tools-javadoc/">Link</a>
