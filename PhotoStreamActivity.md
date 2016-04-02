@@ -25,7 +25,6 @@ onPhotoStreamServiceDisconnected()
 onDestroy()
 --------------------------------------
 onCreate()
-onRestart()
 onStart()
 onResume()
 onPhotoStreamServiceConnected()
