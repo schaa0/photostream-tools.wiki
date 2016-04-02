@@ -1,4 +1,4 @@
-Um mit einem Fragment auf das Objekt des Typs `IPhotoStreamClient` zugreifen zu können, muss die zu dem Fragment übergeordnete Activity von `PhotoStreamFragmentActivity` erben und das Fragment selbst von `PhotoStreamFragment` erben.
+Um über ein Fragment auf mit dem Server kommunizieren zu können, muss die zu dem Fragment übergeordnete Activity von `PhotoStreamFragmentActivity` erben und das Fragment selbst von `PhotoStreamFragment` erben.
 
 Beispiel zu `PhotoStreamFragmentActivity`:
 ```java
