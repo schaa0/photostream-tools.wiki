@@ -15,7 +15,7 @@ Folgende Funktionalitäten werden von der Bibliothek unterstützt:
 
 ## Einbinden der Bibliothek in ein Android Studio Projekt
 
-In der `build.gradle` im Root Ordner des Projekts:
+In der `build.gradle` Datei im Root Ordner des Projekts:
 ```gradle
 allprojects {
     repositories {
