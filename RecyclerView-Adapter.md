@@ -1,7 +1,7 @@
 Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung. Diese Adapter können mit einer <a target="_blank" href="http://developer.android.com/training/material/lists-cards.html">RecyclerView</a> verwendet werden.
 
-* SimplePhotoAdapter
-* SimpleCommentAdapter
+* BasePhotoAdapter
+* BaseCommentAdapter
 
 Für detailliertere Beispiele zu den Adaptern bitte das Beispielprojekt <a href="https://github.com/aschattney/photostream-tools/tree/master/examples" target="_blank">Examples</a> anschauen
 
@@ -39,7 +39,7 @@ public class PhotoAdapter extends SimplePhotoAdapter<PhotoAdapter.PhotoViewHolde
         Photo photo = getItemAtPosition(position);
         BitmapUtils.recycleBitmapFromImageViewIfNecessary(holder.imageView);
         try {
-            Bitmap bitmap = BitmapFactory.decodeStream(new FileInputStream(photo.getImageFilePath()));
+            Bitmap bitmap = BitmapUtils.decodeBitmapFromFile(photo.getImageFile());
             holder.imageView.setImageBitmap(bitmap);
         } catch (FileNotFoundException e) {
             e.printStackTrace();
