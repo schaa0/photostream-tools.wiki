@@ -5,7 +5,7 @@ Die Bibliothek stellt zwei Adapter für Photos und Kommentare zur Verfügung. Di
 
 Für detailliertere Beispiele zu den Adaptern bitte das Beispielprojekt <a href="https://github.com/aschattney/photostream-tools/tree/master/examples" target="_blank">Examples</a> anschauen
 
-### SimplePhotoAdapter
+### BasePhotoAdapter
 
 Dieser Adapter kann verwendet werden um Photos in einer RecyclerView anzuzeigen.
 Um diese Klasse verwenden zu können, müssen Sie von dieser Klasse erben.
@@ -13,7 +13,7 @@ Um diese Klasse verwenden zu können, müssen Sie von dieser Klasse erben.
 Beispiel:
 
 ```java
-public class PhotoAdapter extends SimplePhotoAdapter<PhotoAdapter.PhotoViewHolder> {
+public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder> {
 
     public PhotoAdapter() { }
 
@@ -56,7 +56,7 @@ public class PhotoAdapter extends SimplePhotoAdapter<PhotoAdapter.PhotoViewHolde
 
 ```
 
-### SimpleCommentAdapter
+### BaseCommentAdapter
 
 Dieser Adapter kann verwendet werden um Kommentare in einer RecyclerView anzuzeigen.
 Um diese Klasse verwenden zu können, müssen Sie von dieser Klasse erben.
@@ -64,7 +64,7 @@ Um diese Klasse verwenden zu können, müssen Sie von dieser Klasse erben.
 Beispiel:
 
 ```java
-public class CommentAdapter extends SimpleCommentAdapter<CommentAdapter.CommentViewHolder> {
+public class CommentAdapter extends BaseCommentAdapter<CommentAdapter.CommentViewHolder> {
 
     public CommentAdapter() { }
 	
