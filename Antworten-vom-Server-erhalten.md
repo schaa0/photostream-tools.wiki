@@ -79,5 +79,5 @@ public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListene
 }
 ```
 
-### Andere Methoden
+### Weitere Methoden
 <a target="_blank" href="http://aschattney.github.io/photostream-tools-javadoc/hochschuledarmstadt/photostream_tools/package-summary.html">Javadoc</a>
