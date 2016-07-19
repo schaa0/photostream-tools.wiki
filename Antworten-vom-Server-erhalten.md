@@ -38,9 +38,9 @@ onPhotoStreamServiceDisconnected()
 onDestroy()
 ```
 
-Die Verbindung zu dem Service wird erst getrennt, wenn die Activity tatsächlich beendet wird. Wird die Activity nur in den Hintergrund gebracht (z.B. durch Home-Button oder Starten einer neuen Activity), dann bleibt die Verbindung zu dem Service erhalten!
+Die Verbindung zu dem Service wird erst getrennt, wenn die Activity tatsächlich beendet wird. Wird die Activity nur in den Hintergrund gebracht (z.B. durch Home-Button oder Starten einer neuen Activity), dann bleibt in der pausierten Activity die Verbindung zu dem Service erhalten!
 
-In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks registriert werden.
+In der Methode `onPhotoStreamServiceConnected(...)` können Callbacks/Listener registriert werden.
 Beispiel:
 ```java
 public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener {
