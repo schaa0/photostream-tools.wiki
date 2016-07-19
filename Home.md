@@ -34,7 +34,7 @@ dependencies {
 }
 ```
 
-Im Android Manifest:
+URL des Servers im Android Manifest festlegen:
 ```xml
 ...
 <application>
