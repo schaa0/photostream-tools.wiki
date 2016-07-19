@@ -62,6 +62,7 @@ void onPhotoStreamServiceDisconnected(IPhotoStreamClient ...)
 ```
 
 In der Methode `onPhotoStreamServiceDisconnected(...)` **müssen** registrierte Callbacks wieder entfernt werden. Wird dies nicht durchgeführt, entsteht ein Memory Leak. Das bedeutet, dass die Instanz des Callbacks(hier die Activity) in dem Fall vom Garbage Collector nicht aus dem Speicher entfernt werden kann, weil der Service eine längere Lebenszeit besitzt und noch eine Referenz auf die Activity hält.
+
 Entfernen des Callbacks vom Service:
 ```java
 public ExampleActivity extends PhotoStreamActivity implements OnPhotoLikeListener {
