@@ -37,7 +37,7 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
     @Override
     public void onBindViewHolder(PhotoViewHolder holder, int position) {
         Photo photo = getItemAtPosition(position);
-        BitmapUtils.recycleBitmapFromImageViewIfNecessary(holder.imageView);
+        BitmapUtils.recycleBitmapFromImageView(holder.imageView);
         try {
             Bitmap bitmap = BitmapUtils.decodeBitmapFromFile(photo.getImageFile());
             holder.imageView.setImageBitmap(bitmap);
@@ -49,7 +49,7 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
     @Override
     public void onViewRecycled(PhotoViewHolder holder) {
         super.onViewRecycled(holder);
-        BitmapUtils.recycleBitmapFromImageViewIfNecessary(holder.imageView);
+        BitmapUtils.recycleBitmapFromImageView(holder.imageView);
     }
 
 }
