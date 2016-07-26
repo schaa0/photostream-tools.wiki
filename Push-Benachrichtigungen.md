@@ -17,6 +17,8 @@ public class NotificationBroadcastReceiver extends BroadcastReceiver{
     @Override
     public void onReceive(Context context, Intent intent) {
         if (isNewPhotoIntent(intent)){
+            // Das empfangene Photo ist im Intent enthalten
+            Photo receivedPhoto = intent.getParcelableExtra(IPhotoStreamClient.INTENT_KEY_PHOTO);
             Toast.makeText(context, "Intent empfangen im BroadcastReceiver!", Toast.LENGTH_SHORT).show();
         }
     }
