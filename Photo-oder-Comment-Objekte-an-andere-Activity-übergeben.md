@@ -15,10 +15,10 @@ startActivity(intent);
 In der SecondActivity:
 
 ```java
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        Intent intent = getIntent();
-        Photo photo = intent.getParcelableExtra("key_photo");
-    }
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    Intent intent = getIntent();
+    Photo photo = intent.getParcelableExtra("key_photo");
+}
 ```
