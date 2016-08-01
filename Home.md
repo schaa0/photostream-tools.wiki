@@ -30,7 +30,7 @@ In der `build.gradle` Datei innerhalb des Moduls <i>app</i>:
 ```gradle
 dependencies {
   ...
-  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.61'
+  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.66'
 }
 ```
 
@@ -49,6 +49,10 @@ URL des Servers im Android Manifest festlegen:
 ## Architektur
 
 <a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png" align="center"></a>
+
+## Informationsfluss zwischen User Interface und Bibliothek
+
+<a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/inner_structure.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/inner_structure.png" align="center"></a>
 
 ## Detaillierte Architekturen
 <a target="_blank" href="http://aschattney.github.io/photostream-tools-architecture/">Link</a>
