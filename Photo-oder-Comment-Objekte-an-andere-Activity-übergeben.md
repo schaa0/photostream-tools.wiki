@@ -7,6 +7,17 @@ Jedenfalls können dadurch Java Objekte über Intents übermittelt werden. Wenn 
 int position = 0;
 Photo photo = adapter.getItemAtPosition(position);
 Intent intent = new Intent(this, SecondActivity.class);
-intent.putParcelable("key_photo", photo);
+intent.putExtra("key_photo", photo);
 startActivity(intent);
+```
+
+In der SecondActivity:
+
+```java
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        Intent intent = getIntent();
+        Photo photo = intent.getParcelableExtra("key_photo");
+    }
 ```
