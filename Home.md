@@ -50,7 +50,7 @@ URL des Servers im Android Manifest festlegen:
 
 <a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png" align="center"></a>
 
-## Informationsfluss zwischen User Interface und Bibliothek
+## Informationsfluss innerhalb der App
 
 <a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/inner_structure.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/inner_structure.png" align="center"></a>
 
