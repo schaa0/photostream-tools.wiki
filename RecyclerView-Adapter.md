@@ -15,7 +15,16 @@ Beispiel:
 ```java
 public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder> {
 
-    public PhotoAdapter() { }
+    private static final float BEGIN_SCALE = 0.5f, BEGIN_ALPHA = 0.1f, MAX = 1.0f;
+    private static final int DURATION_IN_MILLIS = 500;
+
+    public PhotoAdapter(){
+        super();
+    }
+
+    public PhotoAdapter(int cacheSizeInMegaByte) {
+        super(cacheSizeInMegaByte);
+    }
 
     static final class PhotoViewHolder extends RecyclerView.ViewHolder {
 
@@ -37,13 +46,17 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
     @Override
     public void onBindViewHolder(PhotoViewHolder holder, int position) {
         Photo photo = getItemAtPosition(position);
-        BitmapUtils.recycleBitmapFromImageView(holder.imageView);
-        try {
-            Bitmap bitmap = BitmapUtils.decodeBitmapFromFile(photo.getImageFile());
-            holder.imageView.setImageBitmap(bitmap);
-        } catch (FileNotFoundException e) {
-            e.printStackTrace();
-        }
+        loadBitmapIntoImageViewAsync(holder, holder.imageView, photo);
+    }
+
+    @Override
+    protected void onBitmapLoadedIntoImageView(ImageView imageView) {
+        // Bild ist in der ImageView gesetzt.
+        // Jetzt kann man zum Beispiel noch eine Animation durchführen
+        imageView.setScaleX(BEGIN_SCALE);
+        imageView.setScaleY(BEGIN_SCALE);
+        imageView.setAlpha(BEGIN_ALPHA);
+        imageView.animate().scaleX(MAX).scaleY(MAX).alpha(MAX).setDuration(DURATION_IN_MILLIS).start();
     }
 
     @Override
