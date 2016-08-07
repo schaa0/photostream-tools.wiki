@@ -59,12 +59,6 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
         imageView.animate().scaleX(MAX).scaleY(MAX).alpha(MAX).setDuration(DURATION_IN_MILLIS).start();
     }
 
-    @Override
-    public void onViewRecycled(PhotoViewHolder holder) {
-        super.onViewRecycled(holder);
-        BitmapUtils.recycleBitmapFromImageView(holder.imageView);
-    }
-
 }
 
 ```
