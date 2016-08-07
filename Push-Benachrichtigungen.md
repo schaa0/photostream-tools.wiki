@@ -1,6 +1,6 @@
 ## PhotoStreamService und BroadcastReceiver
 
-Ist die App im Hintergrund oder beendet und ein anderer Nutzer sendet ein neues Photo an den Server, dann sendet der PhotoStreamService einen Intent mit der Action:
+Ist die App im Hintergrund (also nicht beendet) und ein anderer Nutzer sendet ein neues Photo an den Server, dann sendet der PhotoStreamService einen Intent mit der Action:
 
 `hochschuledarmstadt.photostream_tools.intent.NEW_PHOTO`
 
