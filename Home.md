@@ -8,6 +8,7 @@ Folgende Funktionalitäten werden von der Bibliothek unterstützt:
 - Laden von Photos aus dem Photostream
 - Löschen von Photos aus dem Photostream durch deren Urheber
 - Liken von Photos
+- Suchen von Photos anhand dessen Beschreibung
 - Hinzufügen von Kommentaren zu einem Photo
 - Laden der Kommentare zu einem Photo
 - Löschen von Kommentaren durch deren Urheber
