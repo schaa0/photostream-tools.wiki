@@ -47,6 +47,18 @@ URL des Servers im Android Manifest festlegen:
 </application>
 ```
 
+Größe einer Seite aus dem Stream festlegen:
+```xml
+...
+<application>
+  ...
+    <meta-data
+        android:name="PAGE_SIZE"
+        android:value="6" />
+  ...
+</application>
+```
+
 ## Architektur
 
 <a id="architektur" href="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png"><img style="max-width:600px;" src="https://raw.githubusercontent.com/aschattney/photostream-tools/master/architecture.png" align="center"></a>
