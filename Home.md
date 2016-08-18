@@ -22,7 +22,7 @@ allprojects {
     repositories {
         jcenter()
         maven { url 'http://dl.bintray.com/aschattney/maven' }
-        maven { url "https://jitpack.io" }
+        maven { url 'https://jitpack.io' }
     }
 }
 ```
