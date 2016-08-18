@@ -21,9 +21,8 @@ In der `build.gradle` Datei im Root Ordner des Projekts:
 allprojects {
     repositories {
         jcenter()
-        maven {
-            url 'http://dl.bintray.com/aschattney/maven'
-        }
+        maven { url 'http://dl.bintray.com/aschattney/maven' }
+        maven { url "https://jitpack.io" }
     }
 }
 ```
@@ -31,7 +30,7 @@ In der `build.gradle` Datei innerhalb des Moduls <i>app</i>:
 ```gradle
 dependencies {
   ...
-  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.66'
+  compile 'hochschuledarmstadt.photostream_tools:photostream-tools:0.0.82'
 }
 ```
 
