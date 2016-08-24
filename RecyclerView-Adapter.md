@@ -18,14 +18,6 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
     private static final float BEGIN_SCALE = 0.5f, BEGIN_ALPHA = 0.1f, MAX = 1.0f;
     private static final int DURATION_IN_MILLIS = 500;
 
-    public PhotoAdapter(){
-        super();
-    }
-
-    public PhotoAdapter(int cacheSizeInMegaByte) {
-        super(cacheSizeInMegaByte);
-    }
-
     static final class PhotoViewHolder extends RecyclerView.ViewHolder {
 
         public ImageView imageView;
@@ -45,6 +37,7 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
 
     @Override
     public void onBindViewHolder(PhotoViewHolder holder, int position) {
+        super.onBindViewHolder(holder, position);
         Photo photo = getItemAtPosition(position);
         loadBitmapIntoImageViewAsync(holder, holder.imageView, photo);
     }
@@ -83,6 +76,7 @@ public class CommentAdapter extends BaseCommentAdapter<CommentAdapter.CommentVie
 
     @Override
     public void onBindViewHolder(CommentViewHolder holder, int position) {
+        super.onBindViewHolder(holder, position);
         Comment comment = getItemAtPosition(position);
         holder.commentTextView.setText(comment.getMessage());
     }
