@@ -18,7 +18,7 @@ public class PhotoAdapter extends BasePhotoAdapter<PhotoAdapter.PhotoViewHolder>
     private static final float BEGIN_SCALE = 0.5f, BEGIN_ALPHA = 0.1f, MAX = 1.0f;
     private static final int DURATION_IN_MILLIS = 500;
 
-    static final class PhotoViewHolder extends RecyclerView.ViewHolder {
+    public static final class PhotoViewHolder extends RecyclerView.ViewHolder {
 
         public ImageView imageView;
 
@@ -81,7 +81,7 @@ public class CommentAdapter extends BaseCommentAdapter<CommentAdapter.CommentVie
         holder.commentTextView.setText(comment.getMessage());
     }
 
-    static final class CommentViewHolder extends RecyclerView.ViewHolder{
+    public static final class CommentViewHolder extends RecyclerView.ViewHolder{
 
         public TextView commentTextView;
 
