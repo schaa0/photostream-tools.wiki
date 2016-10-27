@@ -26,7 +26,7 @@ allprojects {
     }
 }
 ```
-In der `build.gradle` Datei des Moduls "app" (Module Level):
+In der `build.gradle` Datei des Moduls "app" (Module Level) folgendes hinzufügen:
 ```gradle
 dependencies {
   ...
