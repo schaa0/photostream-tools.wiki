@@ -16,7 +16,7 @@ Folgende Funktionalitäten werden von der Bibliothek unterstützt:
 
 ## Einbinden der Bibliothek in ein Android Studio Projekt
 
-In der `build.gradle` Datei im Root Ordner des Projekts:
+In der `build.gradle` Datei des Projekts (Project Level) folgendes hinzufügen:
 ```gradle
 allprojects {
     repositories {
@@ -26,7 +26,7 @@ allprojects {
     }
 }
 ```
-In der `build.gradle` Datei innerhalb des Moduls <i>app</i>:
+In der `build.gradle` Datei des Moduls "app" (Module Level):
 ```gradle
 dependencies {
   ...
